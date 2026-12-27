@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.albumbridge.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "JukeboxUpgradeDiskHandlerMixin",
+    "JukeboxUpgradeMixin"
+  ],
+  "client": [
+    "client.JukeboxWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

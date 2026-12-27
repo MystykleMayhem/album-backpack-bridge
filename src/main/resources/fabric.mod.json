@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "album_backpack_bridge",
+  "version": "${version}",
+  "name": "Album Backpack Bridge",
+  "description": "Allows Additional Additions Albums to be placed and played track-by-track in Traveler's Backpack Jukebox upgrades.",
+  "authors": [
+    "Mystara"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.albumbridge.AlbumBridgeMod"
+    ],
+    "client": [
+      "com.albumbridge.AlbumBridgeClientMod"
+    ]
+  },
+  "mixins": [
+    "album-backpack-bridge.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*",
+    "additionaladditions": "*",
+    "travelersbackpack": "*"
+  }
+}
